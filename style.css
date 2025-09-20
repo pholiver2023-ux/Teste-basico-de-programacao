@@ -1,0 +1,160 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #e2e2e2;
+    min-height: 100vh;
+    color: #000;
+    font-weight: 500;
+}
+
+/* HEADER */
+header {
+    padding: 1.5rem;
+    text-align: center;
+    background-color: #011638;
+    color: #fff;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+h2 {
+    color: #172430;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* MAIN */
+main {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background-color: #fff;
+    margin: -20px 2rem 2rem 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* SOMENTE QUESTÕES 1,3,4,6 COM BORDA NOS ITENS */
+.quiz-options.bordered label {
+    border: 2px solid #000300;
+    background: #fff;
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+}
+
+/* Efeito hover */
+.quiz-options.bordered label:hover {
+    background-color: #e9efff;
+}
+
+/* Oculta inputs */
+.quiz-options.bordered input[type="radio"],
+.quiz-options.bordered input[type="checkbox"] {
+    display: none;
+}
+
+/* Texto */
+.quiz-options.bordered label span {
+    flex: 1;
+    transition: all 0.3s ease;
+}
+
+/* Quando selecionado */
+.quiz-options.bordered input[type="radio"]:checked + span,
+.quiz-options.bordered input[type="checkbox"]:checked + span {
+    background-color: #dbeafe;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-weight: 600;
+    display: block;
+    border: 2px solid #011638;
+}
+
+/* INPUTS DE TEXTO E SELECT */
+input[type="text"], select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #ccc;
+    font-size: 1rem;
+    width: 100%;
+}
+
+/* BOTÃO */
+button#submitQuiz {
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button#submitQuiz:hover {
+    background-color: #013366;
+}
+
+/* FEEDBACK */
+#feedback {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f0f4f8;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    main {
+        padding: 1rem;
+        margin: 0.5rem;
+    }
+
+    button#submitQuiz {
+        width: 100%;
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    select,
+    input[type="text"] {
+        font-size: 14px;
+    }
+
+    .quiz-options.bordered label {
+        padding: 10px;
+        font-size: 14px;
+    }
+}

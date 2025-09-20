@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Teste básico de programação</title>
+    <meta name="description" content="Quiz interativo para testar seus conhecimentos sobre T.I">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Teste básico de programação</h1>
+        <p>Agora iremos testar seus conhecimentos para ver se você prestou atenção na apresentação</p>
+    </header>
+
+    <main>
+        <!-- QUESTÃO 1 -->
+        <section>
+            <h2>01. Quais das alternativas abaixo não é uma linguagem de programação?</h2>
+            <form class="quiz-options bordered">
+                <label><input type="radio" name="questao1" value="Java"><span>Java</span></label>
+                <label><input type="radio" name="questao1" value="Python"><span>Python</span></label>
+                <label><input type="radio" name="questao1" value="JavaScript"><span>JavaScript</span></label>
+                <label><input type="radio" name="questao1" value="HTML"><span>HTML</span></label>
+                <label><input type="radio" name="questao1" value="C#"><span>C#</span></label>
+            </form>
+        </section>
+
+        <!-- QUESTÃO 2 -->
+        <section>
+            <h2>02. Qual das seguintes linguagens de programação é mais utilizada para o desenvolvimento web front-end?</h2>
+            <form>
+                <select name="questao2" id="q2">
+                    <option value="">Selecione...</option>
+                    <option value="C++">C++</option>
+                    <option value="CSS">CSS</option>
+                    <option value="COBOL">COBOL</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="Python">Python</option>
+                </select>
+            </form>
+        </section>
+
+        <!-- QUESTÃO 3 -->
+        <section>
+            <h2>03. Qual das seguintes opções é uma característica do machine learning?</h2>
+            <form class="quiz-options bordered">
+                <label><input type="radio" name="questao3" value="Aprender com dados"><span>É a capacidade de uma máquina aprender com dados sem ser explicitamente programada</span></label>
+                <label><input type="radio" name="questao3" value="Desenvolvimento 3D"><span>É o processo de desenvolvimento de jogos em ambientes 3D</span></label>
+                <label><input type="radio" name="questao3" value="Criptografia"><span>É um tipo de hardware especializado em criptografia</span></label>
+                <label><input type="radio" name="questao3" value="Steganografia"><span>É a técnica de esconder mensagens em arquivos de mídia</span></label>
+            </form>
+        </section>
+
+        <!-- QUESTÃO 4 -->
+        <section>
+            <h2>04. O que é um “back-end” em desenvolvimento web?</h2>
+            <form class="quiz-options bordered">
+                <label><input type="radio" name="questao4" value="SO"><span>Um tipo de sistema operacional</span></label>
+                <label><input type="radio" name="questao4" value="Frontend"><span>A parte do site que o usuário pode ver e interagir diretamente no navegador</span></label>
+                <label><input type="radio" name="questao4" value="Backend"><span>A parte do site que o usuário não interage, como o banco de dados e os servidores</span></label>
+                <label><input type="radio" name="questao4" value="Marketing"><span>A equipe de marketing que promove o site</span></label>
+            </form>
+        </section>
+
+        <!-- QUESTÃO 5 -->
+        <section>
+            <h2>05. Cite uma desvantagem e uma vantagem de um curso de graduação tecnólogo</h2>
+            <form>
+                <input type="text" id="q5" name="questao5" placeholder="Responda aqui...">
+            </form>
+        </section>
+
+        <!-- QUESTÃO 6 -->
+        <section>
+            <h2>06. Assinale as alternativas CORRETAS sobre o hardware de um computador</h2>
+            <form class="quiz-options bordered">
+                <label><input type="checkbox" name="questao6" value="Logico"><span>O hardware é de natureza lógica</span></label>
+                <label><input type="checkbox" name="questao6" value="Chrome"><span>Exemplo de hardware é o Google Chrome</span></label>
+                <label><input type="checkbox" name="questao6" value="Software"><span>O hardware é instalado em software</span></label>
+                <label><input type="checkbox" name="questao6" value="Desgaste"><span>O hardware não se desgasta com o tempo</span></label>
+            </form>
+        </section>
+
+        <!-- FEEDBACK -->
+        <section id="feedback"></section>
+
+        <!-- BOTÃO -->
+        <button id="submitQuiz">Enviar Respostas</button>
+    </main>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
